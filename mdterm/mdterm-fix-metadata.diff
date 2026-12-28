@@ -1,0 +1,20 @@
+--- mdterm-2.5.0/Cargo.toml	2006-07-24T01:21:28+00:00
++++ mdterm-2.5.0/Cargo.toml	2026-12-28T23:51:45.844458+00:00
+@@ -59,7 +59,7 @@
+ features = ["use-dev-tty"]
+ 
+ [dependencies.dirs]
+-version = "5"
++version = ">=5, <7"
+ 
+ [dependencies.image]
+ version = "0.25"
+@@ -78,7 +78,7 @@
+ version = "0.2"
+ 
+ [dependencies.notify]
+-version = "7"
++version = ">=7, <9"
+ 
+ [dependencies.open]
+ version = "5"

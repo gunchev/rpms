@@ -1,0 +1,7 @@
+[package]
+summary = "Terminal Markdown viewer with syntax highlighting"
+# The crate also contains CLAUDE.md, which is of no use to someone running mdterm.
+doc-files = ["README.md"]
+cargo-toml-patch-comments = [
+    "Accept dirs 6 and notify 8, which Fedora ships; upstream asks for dirs 5 and notify 7",
+]
