@@ -24,7 +24,8 @@ Packages mdterm from crates.io for Fedora, following the
 ## Supported releases
 
 Fedora 44 and 45. EPEL 10 lacks `ureq`, `ureq-proto`, `utf8-zero` and `assert_no_alloc`, so mdterm does not build
-there without adding those four first.
+there without adding those four first. They were requested on 2026-12-29 in
+<https://bugzilla.redhat.com/show_bug.cgi?id=2607635>, which links the other three requests.
 
 ## When something breaks
 
