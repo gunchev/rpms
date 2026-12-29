@@ -16,10 +16,15 @@ Packages mdterm from crates.io for Fedora, following the
   Change `rust2rpm.toml`, `licenses.txt`, or the patch, then run `make spec`.
 - **Names:** the source package must be `rust-mdterm` (guideline for crates.io programs). Users install
   `mdterm`. The COPR package is also `mdterm`, because COPR matches it against the tag `mdterm-VERSION-RELEASE`.
-- **Do not bundle the libraries.** Fedora 45 has all of them. The patch only widens two version ranges:
+- **Do not bundle the libraries.** Fedora 44 and 45 have all of them. The patch only widens two version ranges:
   `dirs` to `>=5, <7` and `notify` to `>=7, <9`. mdterm 2.5.0 passes all its tests with dirs 6 and notify 8.
 - **`.copr/Makefile` must stay at the top of the repository.** COPR looks for it only there and runs it inside
   the package's subdirectory.
+
+## Supported releases
+
+Fedora 44 and 45. EPEL 10 lacks `ureq`, `ureq-proto`, `utf8-zero` and `assert_no_alloc`, so mdterm does not build
+there without adding those four first.
 
 ## When something breaks
 

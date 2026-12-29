@@ -49,13 +49,13 @@ changelog entry. Otherwise dnf does not see it as an update.
 This is done once, after this directory is on the `master` branch on GitHub.
 
 1. Get an API token from <https://copr.fedorainfracloud.org/api/> and save it as `~/.config/copr`.
-2. Add the package, for Fedora 45 and later only:
+2. Add the package for Fedora 44 and 45. COPR adds later Fedora releases by itself when they branch:
 
    ```bash
    copr-cli add-package-scm dgunchev/dgunchev --name mdterm \
        --clone-url https://github.com/gunchev/rpms.git --subdir mdterm \
        --method make_srpm --webhook-rebuild on \
-       --chroot-denylist 'fedora-43-*,fedora-44-*,fedora-rawhide-*,epel-*,rhel-*'
+       --chroot-denylist 'fedora-43-*,fedora-rawhide-*,epel-*,rhel-*'
    ```
 
 3. Copy the GitHub webhook address from the project's Settings, Integrations page in COPR. Add it to the
